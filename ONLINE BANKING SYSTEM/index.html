@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Online Banking System</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <!-- Glowing Bank Logo -->
+    <div class="logo-wrapper">
+      <img src="https://cdn-icons-png.flaticon.com/512/3039/3039430.png" alt="Bank Logo" class="logo" />
+    </div>
+
+    <h1>Online Banking System</h1>
+
+    <div id="login-form">
+      <h2>Login</h2>
+      <input type="text" id="username" placeholder="Username" required />
+      <input type="password" id="password" placeholder="Password" required />
+      <select id="role">
+        <option value="Customer">Customer</option>
+        <option value="Admin">Admin</option>
+      </select>
+      <button onclick="login()">Login</button>
+      <p id="error" class="error"></p>
+    </div>
+
+    <div id="dashboard" class="hidden">
+      <h2>Welcome, <span id="user"></span>!</h2>
+      <p>You are logged in as: <strong><span id="user-role"></span></strong></p>
+
+      <div id="admin-tools" class="hidden">
+        <h3>Admin Panel</h3>
+        <ul>
+          <li>Manage Users</li>
+          <li>View Logs</li>
+          <li>System Monitoring</li>
+        </ul>
+      </div>
+
+      <div id="customer-tools" class="hidden">
+        <h3>Customer Dashboard</h3>
+        <ul>
+          <li>View Balance</li>
+          <li>Transfer Funds</li>
+          <li>Transaction History</li>
+        </ul>
+      </div>
+
+      <button onclick="logout()">Logout</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
